@@ -1,0 +1,73 @@
+export enum UserRole {
+  CUSTOMER = 'CUSTOMER',
+  WAITER = 'WAITER',
+  COOK = 'COOK',
+  COURIER = 'COURIER',
+  MANAGER = 'MANAGER',
+  ADMIN = 'ADMIN',
+}
+
+export enum OrderStatus {
+  PENDING = 'PENDING',
+  CONFIRMED = 'CONFIRMED',
+  PREPARING = 'PREPARING',
+  READY = 'READY',
+  IN_DELIVERY = 'IN_DELIVERY',
+  DELIVERED = 'DELIVERED',
+  COMPLETED = 'COMPLETED',
+  CANCELLED = 'CANCELLED',
+}
+
+export enum OrderType {
+  DINE_IN = 'DINE_IN',
+  TAKEAWAY = 'TAKEAWAY',
+  DELIVERY = 'DELIVERY',
+  KIOSK = 'KIOSK',
+  QR_ORDER = 'QR_ORDER',
+}
+
+export enum PaymentMethod {
+  CASH = 'CASH',
+  CARD = 'CARD',
+  ONLINE = 'ONLINE',
+  LOYALTY_POINTS = 'LOYALTY_POINTS',
+}
+
+export enum PaymentStatus {
+  PENDING = 'PENDING',
+  PAID = 'PAID',
+  REFUNDED = 'REFUNDED',
+  FAILED = 'FAILED',
+}
+
+export enum ProductCategory {
+  BURGER = 'BURGER',
+  PIZZA = 'PIZZA',
+  SANDWICH = 'SANDWICH',
+  SALAD = 'SALAD',
+  DESSERT = 'DESSERT',
+  DRINK = 'DRINK',
+  SIDE = 'SIDE',
+  OTHER = 'OTHER',
+}
+
+export enum DiscountType {
+  PERCENTAGE = 'PERCENTAGE',
+  FIXED_AMOUNT = 'FIXED_AMOUNT',
+  FREE_ITEM = 'FREE_ITEM',
+}
+
+export enum TableStatus {
+  AVAILABLE = 'AVAILABLE',
+  OCCUPIED = 'OCCUPIED',
+  RESERVED = 'RESERVED',
+  CLEANING = 'CLEANING',
+}
+
+export enum NotificationType {
+  ORDER_CONFIRMED = 'ORDER_CONFIRMED',
+  ORDER_READY = 'ORDER_READY',
+  ORDER_DELIVERED = 'ORDER_DELIVERED',
+  PROMOTION = 'PROMOTION',
+  LOYALTY_REWARD = 'LOYALTY_REWARD',
+}
